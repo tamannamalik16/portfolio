@@ -34,10 +34,10 @@ const ContactSection = () => {
               You can contact me directly at:
             </p>
             <a
-              href="mailto:drishtirwt019@gmail.com"
+              href="mailto:tamannamalik219@gmail.com"
               className="text-purple-400 font-medium text-sm md:text-xl hover:underline transition-all duration-300"
             >
-              drishtirwt019@gmail.com
+              tamannamalik219@gmail.com
             </a>
             <p className="text-white/70 mt-4">
               I’ll try to respond as soon as possible!

@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Drishti Rawat",
+  title: "Tamanna Portfolio", 
   description: "Full Stack Developer Portfolio",
   icons: {
     icon: "/favicon.ico",        // standard favicon

@@ -1,39 +1,35 @@
 export const experiences = [
-     {
-  title: "Software Engineer Trainee",
-  company: "PeopleStrong",
-  period: "August 2025 - Present",
-  description:
-    "Currently working as a Software Engineer Trainee, focusing on full-stack development. Utilizing Angular, Node.js, MariaDB, and TailwindCSS to build and maintain web applications, enhancing both frontend interactivity and backend performance.",
-  type: "internship",
-},
-    {
-      title: "Full Stack Developer",
-      company: "Xellerate",
-      period: "November 2024 - Present",
-      description:
-        "Currently working on a platform that involves both frontend and backend development. Utilized React, Node.js, and PostgreSQL to build and maintain scalable web applications, focusing on creating a seamless user experience and optimizing server-side performance.",
-      type: "internship",
-    },
-    {
-      title: "Frontend Developer",
-      company: "Zenith Excelecia",
-      period: "June 2023 - August 2023",
-      description:
-        "Developed responsive and dynamic web pages using HTML, CSS, and JavaScript. Collaborated closely with the design team to implement UI/UX improvements.",
-      type: "internship",
-    }
-  
-
-   
-  ];
+  {
+    title: "Software Engineer Trainee",
+    company: "PeopleStrong",
+    period: "August 2025 - Present",
+    description:
+      "Currently working as a Software Engineer Trainee, focusing on full-stack development. Utilizing Angular, Node.js, MariaDB, and TailwindCSS to build and maintain web applications, enhancing both frontend interactivity and backend performance.",
+    type: "internship",
+  },
+  {
+    title: "Full Stack Developer",
+    company: "Xellerate",
+    period: "November 2024 - Present",
+    description:
+      "Currently working on a platform that involves both frontend and backend development. Utilized React, Node.js, and PostgreSQL to build and maintain scalable web applications, focusing on creating a seamless user experience and optimizing server-side performance.",
+    type: "internship",
+  },
+  {
+    title: "Frontend Developer",
+    company: "Zenith Excelecia",
+    period: "June 2023 - August 2023",
+    description:
+      "Developed responsive and dynamic web pages using HTML, CSS, and JavaScript. Collaborated closely with the design team to implement UI/UX improvements.",
+    type: "internship",
+  },
+];
 
 export const techStack = [
   // Frontend Basics
   { id: "html", tech: "HTML5", image: "/html_5.png" },
   { id: "css", tech: "CSS3", image: "/css.png" },
   { id: "js", tech: "JavaScript", image: "/javascript.png" },
-  { id: "ts", tech: "TypeScript", image: "/typescript.png" },
 
   // Styling / UI
   { id: "tailwind", tech: "Tailwind CSS", image: "/tailwindcss.png" },
@@ -41,7 +37,6 @@ export const techStack = [
   // Frontend Frameworks
   { id: "reactjs", tech: "React.js", image: "/react.png" },
   { id: "nextjs", tech: "Next.js", image: "/nextjs.png" },
-  { id: "angular", tech: "Angular.js", image: "/AngularJS.png" },
 
   // Backend
   { id: "nodejs", tech: "Node.js", image: "/node.png" },
@@ -50,82 +45,90 @@ export const techStack = [
   // Databases
   { id: "mongodb", tech: "MongoDB", image: "/mongodb.png" },
   { id: "mysql", tech: "MySQL", image: "/mysql.png" },
-  { id: "psotgresql", tech: "PostgreSQL", image: "/PostgresSQL.png" },
-  { id: "redis", tech: "Redis", image: "/Redis.png" },
 
   // Tools / Others
-  { id: "framer", tech: "Framer Motion", image: "/FramerMotion.png" },
   { id: "postman", tech: "Postman", image: "/Postman.png" },
-  { id: "github", tech: "GitHub", image: "/GitHub.png" },
+  { id: "github", tech: "Git & GitHub", image: "/GitHub.png" },
 ];
 
- export  const projects = [
-     {
-    title: "Bookshelf- University Library System",
+export const projects = [
+  {
+    title: "Amazon Price Tracker",
     description:
-      "Bookshelf is a university library system where students can browse the list of books and request access. Admins can view all requests and approve or decline them, managing the library efficiently.",
-    technologies: ["Next.js", "TailwindCSS", "PostgreSQL", "Drizzle ORM", "Upstash Redis", "Node.js"],
-    image: "/projects/UniLib.png",
+      "Track amazon product prices in real time and get notified when the price drops through email notification.",
+    technologies: [
+      "Next.js",
+      "TailwindCSS",
+      "Node.js",
+      "Rainforest API",
+      "JWT",
+      "MongoDB",
+      "Nodemailer",
+    ],
+    image: "/projects/amazon-price-tracker.png",
 
-    liveLink: "https://university-library-yv3t-33960cqeo-drishti-rawats-projects.vercel.app",
+    liveLink: " https://github.com/tamannamalik16/Amazon-Price-Tracker",
   },
-   {
-    title: "ATS Tracker",
+  {
+    title: "Blogging Application",
     description:
-      "ATS Tracker is a simple authentication-based kanban board for tracking job applications in stages: Applied, Interview, Offer, and Rejected. It includes filter functionality and analytics displaying charts for better insights into recruitment progress.",
-    technologies: ["Next.js", "TailwindCSS", "Rechart", "Supabase"],
-    image: "/projects/ats.png",
+      "A simple blogging platform with authentication, allowing users to create, edit, and share blog posts.",
+    technologies: [
+      "React.js",
+      "TailwindCSS",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+    ],
+    image: "/projects/blog-ss.png",
 
-    liveLink: "https://ats-tracker-seven.vercel.app",
+    liveLink: "https://react-blog-project-indol.vercel.app",
   },
-    {
-      title: "Gatherly Event Platform",
-      description:
-        "Gatherly is an event management platform where organizers can post events, and attendees can browse, purchase tickets, and manage their bookings seamlessly.",
-      technologies: ["Next.js", "React", "Node.js", "MongoDB", "Stripe"],
-      image: "/projects/Gatherly.png",
-
-      liveLink: "https://gatherly-six.vercel.app/",
-    },
-    {
-      title: "HireX Job Portal",
-      description:
-        "HireX is a job portal where employers can post job listings, and job seekers can browse and apply for available positions easily.",
-      technologies: [
-        "Next.js",
-        "Node.js",
-        "SQL",
-        "TailwindCSS",
-        "Framer Motion",
-      ],
-      image: "/projects/hirex.png",
-
-      liveLink: "https://job-portel-bay.vercel.app/",
-    },
-    {
-  title: "EarlyDetect",
-  description: "EarlyDetect is a cancer detection platform designed to identify various types of cancers, including general cancer, skin cancer, and lung cancer. Using machine learning models like Random Forest, the platform offers early detection through an intuitive interface. It utilizes a React front-end and a Flask API back-end to provide real-time data processing and predictions, aiding early diagnosis and potential treatment plans.",
-  technologies: [
-    "React",
-    "Flask",
-    "Python",
-    "Machine Learning (Random Forest)",
-    "TailwindCSS",
-    "TypeScript",
-    "Node.js"
-  ],
-  image: "/projects/cancer_detection.png",
-  liveLink: "https://github.com/Drishti-Rawat/EarlyDetect",
-},
-    {
-    title: "Agency Landing Page",
+  {
+    title: "NEWSWAVE",
     description:
-      "A clean and modern landing page for an agency, showcasing frontend skills with responsive design and interactive UI elements built using Next.js and TailwindCSS.",
-    technologies: ["Next.js", "TailwindCSS", "Framer Motion"],
-    image: "/projects/Agency.png",
+      "Newswave is a dynamic news application that provides users with the latest news articles from various categories and sources. Built using React.js for the frontend and Node.js for the backend, it fetches real-time news data from the NewsAPI. allowing users to easily navigate through different news sections such as technology, sports, entertainment, and more. Users can also search for specific news topics and read detailed articles within the app.",
+    technologies: [
+      "React.js",
+      "TailwindCSS",
+      "NewsAPI",
+      "React Router DOM",
+      "React Icons",
+    ],
+    image: "/projects/Newswave.png",
 
-    liveLink: "https://agency-pi-pink.vercel.app/",
+    liveLink: "https://news-wave-project.vercel.app/",
   },
-]
+  {
+    title: "NovaChat-Chatbot",
+    description:
+      "NovaChat is a react chatbot build using Gemini API , provide user with human-like conversations with ai intelligence , minimal & responsive ui, context based replies to the user queries. ",
+    technologies: ["React", "plain css", "Google Gemini Api", "Node.js"],
+    image: "/projects/chatbot.png",
 
+    liveLink: "https://novachatbot-rb8x.onrender.com/",
+  },
+  {
+    title: "Notezipper",
+    description:
+      "Notezipper is a platform where user can safely save their notes, with full authentication to their sensitive data through creating account and CRUD operations for managing personal notes.",
+    technologies: [
+      "React",
+      "Node",
+      "Express.js",
+      "Mongo database",
+      "Bootstrap css",
+    ],
+    image: "/projects/notezipper.png",
+    liveLink: "https://notezipper-8hva.onrender.com",
+  },
+  {
+    title: "Wanderlust- airbnb clone",
+    description:
+      "Wanderlust is a full mern accomodation booking platform with user authentication, location based listing using maps, CRUD functionality for property management. ",
+    technologies: ["Node.js", "Express.js", "plain CSS", "REST APIs"],
+    image: "/projects/wanderlust.png",
 
+    liveLink: "https://wanderlust-project-b7l3.onrender.com/",
+  },
+];

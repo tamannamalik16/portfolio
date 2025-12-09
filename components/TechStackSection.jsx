@@ -1,8 +1,14 @@
 "use client";
 import React, { useState, useEffect } from "react";
-import { FadeInChild, RevealSection, StaggerChildren,WaveBackground, WaveDecoration } from "@/lib/Animation";
+import {
+  FadeInChild,
+  RevealSection,
+  StaggerChildren,
+  WaveBackground,
+  WaveDecoration,
+} from "@/lib/Animation";
 import TechStack from "@/components/TeckStack";
-import {  techStack } from "@/constants/data";
+import { techStack } from "@/constants/data";
 
 const TechStackSection = () => {
   return (
@@ -25,19 +31,14 @@ const TechStackSection = () => {
             </div>
           </FadeInChild>
 
-          
-            
-               
-                <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 px-6">
-                  {techStack.map((item) => (
-                    
-                      <TechStack {...item} key={item.id} />
-                   
-                  ))}
-                </div>
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 px-6">
+            {techStack.map((item) => (
+              <TechStack {...item} key={item.id} />
+            ))}
+          </div>
         </div>
       </StaggerChildren>
     </RevealSection>
   );
 };
-export default TechStackSection
+export default TechStackSection;

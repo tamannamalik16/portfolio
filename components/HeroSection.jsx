@@ -3,16 +3,21 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { FileText, Github, Linkedin, Mail } from "lucide-react";
-import { FadeInChild, RevealSection, StaggerChildren, WaveBackground, WaveDecoration } from "@/lib/Animation";
+import {
+  FadeInChild,
+  RevealSection,
+  StaggerChildren,
+  WaveBackground,
+  WaveDecoration,
+} from "@/lib/Animation";
 import SocialLink from "@/components/SocialLink";
 
 const MainContent = () => {
-
   // Function to handle resume download
   const handleResumeDownload = () => {
-    const link = document.createElement('a');
-    link.href = '/drishti_resume.pdf'; 
-    link.download = 'Drishti_Resume.pdf'; 
+    const link = document.createElement("a");
+    link.href = "/tamanna-resume.pdf";
+    link.download = "Tamanna_Resume.pdf";
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -61,7 +66,7 @@ const MainContent = () => {
               transition={{ delay: 1.0 }}
             >
               <span className="bg-gradient-to-r from-purple-500 via-purple-400 to-purple-500 bg-clip-text text-transparent">
-                Drishti
+                Tamanna
               </span>
             </motion.span>
           </motion.h1>
@@ -91,8 +96,9 @@ const MainContent = () => {
               animate={{ opacity: 1 }}
               transition={{ delay: 1.6 }}
             >
-              Passionate about building innovative web solutions that bridge creativity and functionality.
-              Specializing in modern full-stack development to create seamless, user-centric applications.
+              Passionate about building innovative web solutions that bridge
+              creativity and functionality. Specializing in modern full-stack
+              development to create seamless, user-centric applications.
             </motion.p>
           </motion.div>
 
@@ -105,19 +111,20 @@ const MainContent = () => {
           >
             <SocialLink
               icon={Github}
-              href="https://github.com/Drishti-Rawat/"
+              href="https://github.com/tamannamalik16/"
+              l
               label="Projects"
               className="bg-white/20 hover:bg-white/10 p-4 rounded-lg backdrop-blur-sm"
             />
             <SocialLink
               icon={Linkedin}
-              href="https://www.linkedin.com/in/drishti-rawat-250573216/"
+              href="https://www.linkedin.com/in/tamanna-malik-300081304/"
               label="LinkedIn"
               className="bg-white/20 hover:bg-white/10 p-4 rounded-lg backdrop-blur-sm"
             />
             <SocialLink
               icon={Mail}
-              href="mailto:drishtirwt019@gmail.com"
+              href="mailto:tamannamalik219@gmail.com"
               label="Email"
               className="bg-white/20 hover:bg-white/10 p-4 rounded-lg backdrop-blur-sm"
             />
